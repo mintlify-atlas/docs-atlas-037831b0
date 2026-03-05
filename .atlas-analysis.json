@@ -1,0 +1,97 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "JobSpy JS",
+  "projectDescription": "TypeScript job scraper for LinkedIn, Indeed, Glassdoor, Google, ZipRecruiter, Bayt, Naukri & BDJobs",
+  "theme": "palm",
+  "primaryColor": "#d88982",
+  "lightColor": "#889aa4",
+  "darkColor": "#31654c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "SDK",
+            "pages": [
+              "sdk/scrape-jobs",
+              "sdk/fetch-linkedin-job",
+              "sdk/fetch-job-details",
+              "sdk/types-and-enums"
+            ]
+          },
+          {
+            "group": "CLI",
+            "pages": [
+              "cli/overview",
+              "cli/basic-usage",
+              "cli/all-options",
+              "cli/config-profiles",
+              "cli/deduplication"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/authentication",
+              "guides/supported-sites",
+              "guides/proxy-configuration",
+              "guides/country-support",
+              "guides/mcp-server"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Functions",
+            "pages": [
+              "api/scrape-jobs",
+              "api/fetch-linkedin-job",
+              "api/fetch-job-details"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api/types/scrape-jobs-params",
+              "api/types/job-post",
+              "api/types/job-response",
+              "api/types/enums"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-site job scraping across 9 platforms",
+    "SDK, CLI, and MCP server interfaces",
+    "Browser TLS fingerprint emulation with wreq-js",
+    "Proxy rotation and concurrent scraping",
+    "Config profiles with automatic deduplication",
+    "Credential-based authentication fallback",
+    "60+ country support for Indeed/Glassdoor",
+    "Salary extraction and normalization"
+  ],
+  "publicApiSurface": [
+    "scrapeJobs(params: ScrapeJobsParams): Promise<JobResponse>",
+    "fetchLinkedInJob(id: string, options?): Promise<LinkedInJobDetails>",
+    "fetchJobDetails(site: string, id: string, options?): Promise<JobPost>",
+    "Site enum (LINKEDIN, INDEED, GLASSDOOR, GOOGLE, etc.)",
+    "JobType enum (FULL_TIME, PART_TIME, CONTRACT, etc.)",
+    "CompensationInterval enum (YEARLY, MONTHLY, HOURLY, etc.)",
+    "DescriptionFormat enum (MARKDOWN, HTML, PLAIN)",
+    "CLI: jobspy --site <sites> --search-term <term> [options]"
+  ]
+}
